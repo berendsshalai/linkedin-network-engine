@@ -1,28 +1,3 @@
-<div align="center">
-
-&#x20; <img src="./assets/banner.svg" alt="LinkedIn Network Engine Banner" width="100%" />
-
-</div>
-
-
-
-<br />
-
-
-
-<div align="center">
-
-
-
-\[!\[Python](https://shields.io)](https://python.org)
-
-\[!\[Selenium](https://shields.io)](https://selenium.dev)
-
-\[!\[Status](https://shields.io)](https://github.com/berendsshalai)
-
-
-
-</div>
 
 
 
