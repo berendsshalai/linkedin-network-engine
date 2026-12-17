@@ -1,6 +1,6 @@
 <div align="center">
 
-&#x20; <img src="./assets/banner.jpg" alt="LinkedIn Network Engine Banner" width="100%" />
+&#x20; <img src="./assets/banner.svg" alt="LinkedIn Network Engine Banner" width="100%" />
 
 </div>
 
